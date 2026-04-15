@@ -202,9 +202,7 @@ create_default_admin()
 if st.session_state.user is None and not st.session_state.show_dashboard:
     st.title("💙 StressMap")
     st.subheader("A warm space for your mental wellness 🌿")
-    if len(users[users["role"].str.lower() == "admin"]) > 0:
-        st.info("🔐 **Demo Admin Account:** Username: `admin` | Password: `admin123`")
-
+    
     option = st.selectbox("Choose:", ["Login","Sign Up","Guest"])
 
     if option == "Login":
